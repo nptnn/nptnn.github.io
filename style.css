@@ -1,0 +1,219 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #000000;
+  color: #ffffff;
+  font-family: 'Courier New', Courier, monospace;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 40px 16px;
+}
+
+
+.pages {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 540px;
+  max-width: 100%;
+}
+
+
+.windowwrapper {
+  width: 100%;
+  max-height: 1000px;
+  opacity: 1;
+  transform: translateY(0);
+  overflow: hidden;
+  transition:
+    max-height 0.55s cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 0.45s ease,
+    transform 0.45s cubic-bezier(0.22, 1, 0.36, 1),
+    margin-top 0.45s ease;
+}
+
+
+#page2 {
+  margin-top: 28px;
+}
+
+
+.windowwrapper.collapsed {
+  max-height: 0;
+  opacity: 0;
+  transform: translateY(-16px);
+  margin-top: 0;
+  pointer-events: none;
+}
+
+
+.tab {
+  background-color: #4a0d0d;
+  color: #c93838;
+  display: inline-block;
+  padding: 5px 22px 4px 12px;
+  border: 2px solid #8a1c1c;
+  border-bottom: none;
+  border-radius: 4px 14px 0 0;
+  font-weight: bold;
+  font-size: 13px;
+}
+
+
+.windowbox {
+  border: 2px solid #8a1c1c;
+  background-color: #050505;
+}
+
+
+.windowheader {
+  background-color: #4a0d0d;
+  padding: 6px 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 2px solid #8a1c1c;
+}
+
+.windowtitle {
+  color: #140202;
+  font-weight: bold;
+  font-size: 15px;
+}
+
+.nav-btn {
+  background: none;
+  border: none;
+  color: #e04343;
+  font-family: inherit;
+  font-weight: bold;
+  font-size: 16px;
+  cursor: pointer;
+  letter-spacing: -1px;
+  transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.nav-btn:hover {
+  color: #ffffff;
+  transform: scale(1.08);
+}
+
+
+.windowcontent {
+  padding: 16px;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 12px;
+  align-items: start;
+}
+
+
+.redtext {
+  color: #b82525;
+}
+
+.textblock {
+  font-size: 12px;
+  line-height: 1.35;
+  text-align: center;
+  margin-bottom: 12px;
+}
+
+.name {
+  font-size: 28px;
+  text-align: center;
+  letter-spacing: 2px;
+}
+
+.info {
+  font-size: 12px;
+  text-align: center;
+  margin-bottom: 8px;
+}
+
+.hobbies,
+.socialtext {
+  text-align: center;
+  font-size: 14px;
+  margin-bottom: 6px;
+}
+
+.hobbylist {
+  list-style: none;
+  font-size: 10px;
+  text-align: center;
+  line-height: 1.5;
+  margin-bottom: 12px;
+}
+
+.aboutlist {
+  list-style: none;
+  font-size: 11px;
+  line-height: 1.4;
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+.tinynote {
+  font-size: 9px;
+  text-align: center;
+  margin-bottom: 8px;
+}
+
+.sixfortyfive {
+  margin-top: 12px;
+  margin-bottom: 0;
+}
+
+
+.grid-img {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border: 1px solid #330808;
+  display: block;
+}
+
+.logos {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  align-items: center;
+}
+
+.logoimg {
+  max-width: 90%;
+  height: auto;
+}
+
+
+.icons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 12px;
+}
+
+.icons a {
+  color: #b82525;
+  display: inline-flex;
+  transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.icons a:hover {
+  color: #ffffff;
+  transform: scale(1.15);
+}
+
+.social-svg {
+  width: 20px;
+  height: 20px;
+  fill: currentColor;
+}
